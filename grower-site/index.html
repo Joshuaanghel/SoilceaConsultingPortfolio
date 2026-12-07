@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Soilcea | CarriCea T1 Grower Packet</title>
+  <meta name="description" content="A grower-facing Soilcea website concept for CarriCea T1, HLB-resistant citrus rootstock, acre economics, field proof, and grower packet requests." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='30' cy='34' r='21' fill='%23d87932'/%3E%3Cpath d='M34 15c9 0 16-5 19-11 2 10-3 19-13 22-4 1-8 1-12 0 0-7 2-11 6-11z' fill='%2377ad68'/%3E%3C/svg%3E" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <main id="main" class="site-shell">
+    <section class="slice hero-slice" id="top" aria-label="Soilcea CarriCea T1 hero and proof metrics">
+      <img class="slice-art" src="assets/slices/hero-metrics.png" alt="Soilcea hero with CarriCea T1 rootstock tree, exposed roots, grower one-pager, proof marks, and HLB cost metrics." />
+      <nav class="hotspots hero-hotspots" aria-label="Primary navigation">
+        <a class="hotspot nav-challenge" href="#challenge" aria-label="Jump to The Challenge"></a>
+        <a class="hotspot nav-product" href="#product" aria-label="Jump to CarriCea T1"></a>
+        <a class="hotspot nav-proof" href="#proof" aria-label="Jump to Proof"></a>
+        <a class="hotspot nav-resources" href="#resources" aria-label="Jump to Resources"></a>
+        <a class="hotspot nav-about" href="#about" aria-label="Jump to About"></a>
+        <a class="hotspot nav-packet" href="#packet" aria-label="Jump to Grower Packet"></a>
+        <a class="hotspot top-packet" href="mailto:Yanni@Soilcea.com" aria-label="Email Yanni at Soilcea"></a>
+        <a class="hotspot hero-packet" href="#packet" aria-label="Get your grower packet"></a>
+        <a class="hotspot one-pager-link" href="#one-pager" aria-label="See the one-pager"></a>
+        <button class="hotspot paper-download print-btn" type="button" aria-label="Download and print the one-pager"></button>
+      </nav>
+      <span class="anchor" id="challenge"></span>
+      <span class="anchor" id="product"></span>
+    </section>
+
+    <section class="slice calculator-slice" id="economics" aria-label="Run your numbers calculator">
+      <img class="slice-art" src="assets/slices/calculator.png" alt="Run Your Numbers paper calculator section with annual benefit card and grower sticky note." />
+      <form class="calc-live" id="acre-calculator" aria-label="Estimate annual benefit">
+        <label class="calc-row acres-row">
+          <span>Your grove size in acres</span>
+          <input id="acres-range" type="range" min="25" max="500" value="100" />
+          <input id="acres" class="mini-input" type="number" min="1" value="100" />
+        </label>
+        <label class="calc-row yield-row">
+          <span>Your current yield in boxes per acre</span>
+          <input id="yield-range" type="range" min="200" max="900" value="600" />
+          <input id="yield" class="mini-input" type="number" min="0" value="600" />
+        </label>
+        <label class="calc-row price-row">
+          <span>Your current citrus price per box</span>
+          <input id="price-range" type="range" min="3" max="12" step="0.25" value="7" />
+          <input id="price" class="mini-input" type="number" min="0" step="0.25" value="7.00" />
+        </label>
+        <label class="calc-row timeline-row">
+          <span>Replanting timeline</span>
+          <input id="timeline-range" type="range" min="18" max="36" value="28" />
+          <select id="timeline">
+            <option value="28">26-28 months</option>
+            <option value="24">24 months</option>
+            <option value="36">30-36 months</option>
+          </select>
+        </label>
+      </form>
+      <div class="benefit-live" aria-live="polite">
+        <strong id="annual-result">$150,300</strong>
+        <span class="per-year">per year</span>
+        <span id="yield-lift" class="row-value yield-lift">$120,000</span>
+        <span id="fruit-quality" class="row-value fruit-quality">$24,000</span>
+        <span id="tree-health" class="row-value tree-health">$6,300</span>
+      </div>
+    </section>
+
+    <section class="slice" id="proof" aria-label="Rootstock science and field proof">
+      <img class="slice-art" src="assets/slices/science-proof.png" alt="Rootstock science and field proof section with citrus root illustration, benefit tiles, trial cards, and UF IRREC note." />
+    </section>
+
+    <section class="slice" id="resources" aria-label="Regulatory proof and articles">
+      <img class="slice-art" src="assets/slices/regulatory-resources.png" alt="Regulatory proof strip and articles and grants section with Florida trial-site map." />
+      <a class="hotspot resources-link" href="https://soilcea.com/" target="_blank" rel="noopener" aria-label="View all Soilcea articles and grants"></a>
+      <a class="hotspot article-link article-link-1" href="https://soilcea.com/" target="_blank" rel="noopener" aria-label="Read CarriCea T1 field performance update"></a>
+      <a class="hotspot article-link article-link-2" href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2126741" target="_blank" rel="noopener" aria-label="Read Soilcea NSF SBIR grant information"></a>
+      <a class="hotspot article-link article-link-3" href="https://ask.ifas.ufl.edu/publication/CG086" target="_blank" rel="noopener" aria-label="Read about HLB and rootstock resistance"></a>
+      <a class="hotspot article-link article-link-4" href="https://soilcea.com/" target="_blank" rel="noopener" aria-label="Read USDA acceptance information"></a>
+    </section>
+
+    <section class="slice team-slice" id="about" aria-label="Soilcea team">
+      <img class="slice-art" src="assets/slices/team.png" alt="Soilcea team paper-card section with empty portrait frames." />
+      <a class="hotspot team-link" href="https://soilcea.com/" target="_blank" rel="noopener" aria-label="Meet the Soilcea team"></a>
+      <div class="team-overlays" aria-label="Real Soilcea team portraits">
+        <article class="member member-1">
+          <img src="assets/team/yianni-lagos.png" alt="Yianni Lagos" />
+          <div><strong>Yianni Lagos</strong><span>President &amp; CEO</span></div>
+        </article>
+        <article class="member member-2">
+          <img src="assets/team/quinton-allen.png" alt="Quinton Allen, PhD" />
+          <div><strong>Quinton Allen, PhD</strong><span>Senior Scientist</span></div>
+        </article>
+        <article class="member member-3">
+          <img src="https://soilcea.com/wp-content/uploads/2025/01/Ron-Edwards-2.png" alt="Ron Edwards" />
+          <div><strong>Ron Edwards</strong><span>Business Advisor</span></div>
+        </article>
+        <article class="member member-4">
+          <img src="https://soilcea.com/wp-content/uploads/2025/01/Brendan.jpg" alt="Brendan Mormile, PhD" />
+          <div><strong>Brendan Mormile, PhD</strong><span>Scientist</span></div>
+        </article>
+        <article class="member member-5">
+          <img src="assets/team/ron-english.jpg" alt="Ron English" />
+          <div><strong>Ron English</strong><span>Citrus Grower</span></div>
+        </article>
+        <article class="member member-6">
+          <img src="https://soilcea.com/wp-content/uploads/2025/09/DSC_1412.jpg" alt="Ava Turchiarolo" />
+          <div><strong>Ava Turchiarolo</strong><span>Lab Technician</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="slice onepager-slice" id="one-pager" aria-label="One-pager download and frequently asked questions">
+      <img class="slice-art" src="assets/slices/onepager-faq.png" alt="Downloadable one-pager and frequently asked questions section." />
+      <button class="hotspot onepager-download print-btn" type="button" aria-label="Download and print the one-pager"></button>
+      <div class="faq-controls" aria-label="Frequently asked questions">
+        <button type="button" data-answer="Yes. CarriCea T1 is presented here as EPA-approved for HLB protection, with proof materials included in the grower packet.">Is CarriCea T1 really approved for HLB?</button>
+        <button type="button" data-answer="The positioning centers on HLB protection, rootstock performance, and grove economics rather than CRISPR as the primary selling point.">How is this different from other rootstocks?</button>
+        <button type="button" data-answer="Actual lift depends on your block, scion, disease pressure, planting plan, and management, which is why the calculator keeps assumptions transparent.">What kind of yield increase can I expect?</button>
+        <button type="button" data-answer="The right next step is a block-level conversation around your soil, county, timeline, and grove goals.">Will it work in my soil and conditions?</button>
+        <button type="button" data-answer="The grower packet should help frame availability, order timing, and planting-season planning for your operation.">When can I plant?</button>
+      </div>
+      <p class="faq-status" role="status"></p>
+    </section>
+
+    <section class="slice footer-slice" id="packet" aria-label="Get your grower packet">
+      <img class="slice-art" src="assets/slices/footer-packet.png" alt="Full-width Soilcea grower packet form and footer." />
+      <form class="packet-form">
+        <label><span>First name</span><input name="firstName" autocomplete="given-name" required /></label>
+        <label><span>Last name</span><input name="lastName" autocomplete="family-name" required /></label>
+        <label><span>Farm or company</span><input name="company" autocomplete="organization" /></label>
+        <label><span>Email</span><input name="email" type="email" autocomplete="email" required /></label>
+        <label><span>Phone</span><input name="phone" autocomplete="tel" /></label>
+        <label><span>County / location</span><input name="location" /></label>
+        <button type="submit">Send My Packet</button>
+        <p class="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
