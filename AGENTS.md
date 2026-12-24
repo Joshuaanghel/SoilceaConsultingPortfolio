@@ -1,10 +1,5 @@
-# Soilcea consulting portfolio
+# Soilcea portfolio: notes for ChatGPT, Codex and other agents
 
-Josh's record of the Soilcea grower-site work, for his portfolio. Reference only: the live site is the Joshuaanghel/soilcea-grower-site repo, deployed at soilcea.com.
+Before you do anything in this repo, open `CLAUDE.md` in this folder, read all of it and follow it. It holds this repo's rules for every coding agent. Where it says Claude or Claude Code, that means you, except where it names a command such as `claude -p`.
 
-- `index.html` is the portfolio piece (Apr 26, 2026).
-- `grower-site/` is a snapshot of the May 2026 redesign work.
-- `docs/soilcea-grower-site-research.md` is the research behind that redesign.
-- The repo has no deploy config; nothing deploys from it.
-
-- These rules live in `AGENTS.md`, which ChatGPT, Codex and most other agents read. `CLAUDE.md` holds only `@AGENTS.md`, so Claude reads the same file. Edit `AGENTS.md`.
+Change a rule in `CLAUDE.md`, never here. This file adds only what the Claude Project of the same name tells Claude.
